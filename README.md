@@ -1,7 +1,7 @@
 Mathias' Work:\
 `BasketballDetection2`: YOLO basketball detection\
 `BasketballAndKalman`: YOLO basketball detection + Kalman Filter estimate as prior for YOLO's search + Kalman modifies YOLO's detected basketball location\
-`BasketballKalamnAcceleration.py`: YOLO basketball detection + Kalman Filter estimate as prior for YOLO's search + updating the basketball location + Kalman modifies YOLO's detected basketball location very little\
+`BasketballKalamnAcceleration.py`: YOLO basketball detection + Kalman Filter estimate as prior for YOLO's search + updating the basketball location + Kalman modifies YOLO's detected basketball location very little
 
 Jeff's Work:\
 `EE_332_Final_Project.ipynb`: Google Colab notebook of our algorithm (prior + YOLO --> EdgeSAM --> RANSAC --> Cone Fitting --> Scale Cone Center Ray by R_ball/sin(theta) for 3D position of basketball to camera in camera's frame\
